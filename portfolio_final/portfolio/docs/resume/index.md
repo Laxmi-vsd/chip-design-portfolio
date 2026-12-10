@@ -1,10 +1,3 @@
----
-layout: default
-title: Laxmidhar Barik — VLSI Physical Design Engineer & Researcher
----
-
-<div align="center">
-
 # Laxmidhar Barik
 
 ### I turn chip designs into real, manufacturable layouts — and I’m building the tools for tomorrow’s 3D chips.
@@ -16,8 +9,6 @@ title: Laxmidhar Barik — VLSI Physical Design Engineer & Researcher
 [![GitHub](https://img.shields.io/badge/GitHub-Projects-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Blaxmidhar)
 
 📱 +91-9937876586 · 📍 Bhubaneswar, Odisha, India
-
-</div>
 
 > ### 💼 Open to Opportunities
 > Looking for **research internships** and **industry collaborations** in **3D chip design, advanced packaging, and physical design automation**. Happy to talk!
@@ -123,7 +114,7 @@ What makes my profile different: I understand the **whole chain** — from how a
 
 | Degree | Institute | Year | Score |
 |---|---|---|---|
-| **Ph.D.**, VLSI Physical Design | IIT Bhubaneswar | 2026 – Present | **CGPA8.67**|
+| **Ph.D.**, VLSI Physical Design | IIT Bhubaneswar | 2026 – Present | — |
 | **M.Tech**, VLSI Design & Embedded Systems | NIT Raipur | 2023 – 2025 | **CGPA 9.3** |
 | **B.Tech**, Electrical & Electronics Engg. | BPUT, Odisha | 2018 – 2022 | **CGPA 9.04** |
 
@@ -148,13 +139,9 @@ What makes my profile different: I understand the **whole chain** — from how a
 
 ---
 
-<div align="center">
-
 ## 📬 Let’s Work Together
 
 Looking for someone who understands chips **from the transistor to the final layout**?
 I’d love to hear from you.
 
 **[📧 bariklaxmidhar81446@gmail.com](mailto:bariklaxmidhar81446@gmail.com)** · **[🔗 LinkedIn](https://linkedin.com/in/Laxmidhar-Barik)** · **[💻 GitHub](https://github.com/Blaxmidhar)**
-
-</div>
