@@ -30,6 +30,6 @@
 | # | Type | Venue | Year | Status |
 |---|------|-------|------|--------|
 | 1 | Journal | Applied Physics A(Q2) | 2026 | Accepted |
-| 2 | Journal | Scientific Reports (Q1) | 2025 | Submitted |
+| 2 | Journal | Scientific Reports (Q1) | 2025 | Published |
 | 3 | Conference | IEEE DevIC | 2025 | Published |
 
