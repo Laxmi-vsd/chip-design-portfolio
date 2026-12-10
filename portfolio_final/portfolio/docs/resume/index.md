@@ -123,7 +123,7 @@ What makes my profile different: I understand the **whole chain** — from how a
 
 | Degree | Institute | Year | Score |
 |---|---|---|---|
-| **Ph.D.**, VLSI Physical Design | IIT Bhubaneswar | 2026 – Present | — |
+| **Ph.D.**, VLSI Physical Design | IIT Bhubaneswar | 2026 – Present | **CGPA8.67**|
 | **M.Tech**, VLSI Design & Embedded Systems | NIT Raipur | 2023 – 2025 | **CGPA 9.3** |
 | **B.Tech**, Electrical & Electronics Engg. | BPUT, Odisha | 2018 – 2022 | **CGPA 9.04** |
 
