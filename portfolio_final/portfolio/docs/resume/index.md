@@ -1,74 +1,160 @@
-axmidhar Barik
+---
+layout: default
+title: Laxmidhar Barik — VLSI Physical Design Engineer & Researcher
+---
 
-Ph.D. Researcher, VLSI Physical Design — IIT Bhubaneswar
+<div align="center">
 
-📧 bariklaxmidhar81446@gmail.com · 📱 +91-9937876586 🔗 LinkedIn · 💻 GitHub
+# Laxmidhar Barik
 
-About Me
+### I turn chip designs into real, manufacturable layouts — and I’m building the tools for tomorrow’s 3D chips.
 
-I am a Ph.D. researcher at IIT Bhubaneswar working on physical design for monolithic 3D CFET (Complementary FET) ICs. My research spans Design-Technology Co-Optimization (DTCO), from device-level modeling with BSIM-CMG and Sentaurus TCAD, through PDK and standard-cell development, to RTL-to-GDSII implementation and sign-off.
+**Ph.D. Researcher · VLSI Physical Design · IIT Bhubaneswar**
 
-I have hands-on experience with Cadence Innovus, Genus, Synopsys PrimeTime, Fusion Compiler and OpenROAD, including a full physical implementation of a SHA256 core on a modified ASAP7 7nm technology.
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bariklaxmidhar81446@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/Laxmidhar-Barik)
+[![GitHub](https://img.shields.io/badge/GitHub-Projects-black?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Blaxmidhar)
 
-🔍 Currently seeking industry research collaborations and research internships in 2.5D/3D IC integration, advanced packaging, and physical design automation.
+📱 +91-9937876586 · 📍 Bhubaneswar, Odisha, India
 
-🆕 Recent Updates
-2026 — Paper published in Scientific Reports: "High-performance AlN/β-Ga₂O₃ MOSHEMT biosensor: Next-generation biomolecular sensing" (doi:10.1038/s41598-026-66206-9).
-2026 — Started Ph.D. in VLSI Physical Design at IIT Bhubaneswar.
-CFET PDK progress — Authored CDL netlists for 35 CFET standard cells (stacked BSIM-CMG nFET + pFET topology) and patched the ASAP7 Virtuoso tech file with 8 inter-tier via definitions and DRC spacing rules across 14 CFET-specific layers — an estimated 30–35% of a complete CFET PDK.
-Physical design — Completed full RTL-to-GDSII implementation of a SHA256 core on modified ASAP7 7nm in Cadence Innovus, with post-route SPEF-based sign-off STA in Synopsys PrimeTime.
-Tool exploration — Installed and evaluated SMTCell 2.0 (UCSD, CP-SAT solver) for automated CFET standard-cell layout generation.
-🔬 Ph.D. Research — PDK Development for Sub-2 nm CFET Technology
+</div>
 
-IIT Bhubaneswar · 2026 – Present
+> ### 💼 Open to Opportunities
+> Looking for **research internships** and **industry collaborations** in **3D chip design, advanced packaging, and physical design automation**. Happy to talk!
 
-Developing an open-source RTL-to-GDSII flow for monolithic 3D CFET ICs using OpenROAD, addressing the "true 3D place-and-route" gap identified as future work in recent hybrid-bonding literature (RosettaStone 2.0, ISPD 2026).
-Building a TCAD-correlated CFET PDK, targeting Liberty (.db) characterization via Cadence Liberate and Synopsys lc_shell.
-Generated Sentaurus TCAD simulation decks (SDE geometry, SDevice electrothermal physics, material parameters) for monolithic 3D CFET devices, following Jang et al. (IEEE Access 2021), with Python post-processing.
-Evaluated COMSOL for CFET electrothermal/mechanical simulation and generated BSIM-CMG 110.0 model cards for 7nm-class nanosheet/GAA transistors.
-Investigating CFET-specific physical verification as a thesis novelty, positioned against FinFET-only tools such as PROBE3.0.
-🛠️ Physical Implementation Projects
-SHA256 — RTL-to-GDSII on Modified ASAP7 7nm
+---
 
-Cadence Genus · Cadence Innovus · Synopsys PrimeTime
+## 👋 About Me
 
-Full flow: floorplanning, power planning, placement, CTS and routing.
-Hierarchical PDN: M6/M7 rings, M3/M4 stripes, M1 rails, plus tap-cell insertion.
-Debugged post-route DRC violations and ran sign-off STA in PrimeTime using post-route SPEF, analysing setup/hold closure.
-Post-route layout (Innovus)	Density map (Innovus)
-SHA256 post-route layout in Cadence Innovus	SHA256 placement density map in Cadence Innovus
-Routed SHA256 core with clock net highlighted	Density map across the core (values ≈ 0.75–0.97)
-Open-Source & Commercial Flow Exposure
+I work on **physical design** — the stage where a chip’s logic is turned into the actual layout that a factory can build.
 
-OpenROAD (ORFS) · Synopsys Fusion Compiler · ICC2
+My Ph.D. focuses on **CFET**, a next-generation transistor where two transistors are **stacked on top of each other** to save space. I’m building the design kit and the design flow that engineers will need to make chips with this technology.
 
-Ran a 32-bit Vedic multiplier through the OpenROAD (ORFS) flow on Nangate45.
-Ran Fusion Compiler synthesis (fc_shell) for an AES cipher and a RISC-V SoC (VSDBabySoC), including NDM creation and TLUPlus parasitic setup.
-Reviewed ICC2 reference-methodology flows and PROBE-format interconnect tech files for ASAP7.
+What makes my profile different: I understand the **whole chain** — from how a single transistor behaves, to how standard cells are made, to how a full chip is placed, routed and signed off.
 
-Routed design in Synopsys Fusion Compiler Routing stage in Synopsys Fusion Compiler.
+---
 
-🧰 Technical Skills
-Area	Tools / Skills
-Physical Design & Sign-off	Cadence Innovus, Cadence Genus, Synopsys PrimeTime, Synopsys Fusion Compiler, ICC2, OpenROAD (ORFS)
-Device & TCAD Modeling	BSIM-CMG, Sentaurus TCAD (SDE, SDevice), COMSOL
-PDK & Standard Cells	Cadence Virtuoso, CDL netlisting, Cadence Liberate, Synopsys lc_shell, ASAP7, DRC/LVS
-Verification & Scripting	SystemVerilog, UVM, Python
-Research Domains	2.5D/3D IC Integration, DTCO, CFET PDK Development, Physical Design Automation, Advanced Packaging
-🎓 Education
-Ph.D., VLSI Physical Design — IIT Bhubaneswar, Odisha (2026 – Present)
-M.Tech, VLSI Design & Embedded Systems — NIT Raipur, Chhattisgarh (2023 – 2025) · CGPA: 9.3
-B.Tech, Electrical & Electronics Engineering — BPUT, Odisha (2018 – 2022) · CGPA: 9.04
+## ⭐ At a Glance
 
-Prior research (M.Tech): TCAD simulation and analytical capacitance modeling of AlN/β-Ga₂O₃ and GaN MOSHEMT biosensors, with ML integration for detection sensitivity.
+| | |
+|:---:|:---|
+| 🧠 **Full-flow experience** | Taken a design from RTL code all the way to final GDSII layout |
+| 🛠️ **Industry tools** | Cadence Innovus & Genus · Synopsys PrimeTime, Fusion Compiler & ICC2 |
+| 🔓 **Open-source tools** | OpenROAD (ORFS) |
+| 🔬 **Device know-how** | Sentaurus TCAD · BSIM-CMG · COMSOL |
+| 📄 **Publications** | 2 papers (Scientific Reports 2026, IEEE DevIC 2025) |
+| 🎓 **Academics** | M.Tech CGPA 9.3 · B.Tech CGPA 9.04 · GATE qualified twice |
 
-📄 Publications
-S. Samal, L. Barik, R. Kumar, et al., "High-performance AlN/β-Ga₂O₃ MOSHEMT biosensor: Next-generation biomolecular sensing," Scientific Reports, 2026. doi:10.1038/s41598-026-66206-9
-S. Samal, L. Barik, A. Kumar, and G. P. Mishra, "GaN Heterostructure-Based MOSHEMT with an Embedded Cavity for Neutral Biomolecule Detection," in 2025 Devices for Integrated Circuit (DevIC), IEEE, Apr. 2025, pp. 380–384.
-🏆 Achievements
-GATE 2023 (EE) — Qualified, AIR 3193
-GATE 2024 (EE) — Qualified, AIR 6005
-INUP-i2i 18th User Awareness Workshop, Device Fabrication & Characterization Facility, IIT Delhi (Dec 2024)
-📬 Contact
+---
 
-Open to research collaborations and internships in 3D IC, advanced packaging and physical design automation. Reach me at bariklaxmidhar81446@gmail.com or on LinkedIn.
+## 🆕 Latest News
+
+- 📄 **2026** — My paper on high-performance biosensors was published in ***Scientific Reports*** (Nature Portfolio). [Read it →](https://doi.org/10.1038/s41598-026-66206-9)
+- 🎓 **2026** — Started my **Ph.D. at IIT Bhubaneswar** in VLSI Physical Design.
+- 🧱 **CFET design kit** — Created circuit descriptions for **35 standard cells** and added **8 new layer-to-layer connections** across **14 new layers** — about **one-third** of a complete design kit done.
+- 🔐 **SHA256 chip layout** — Completed a full chip implementation on a **7nm** technology, including final timing checks.
+- 🤖 **Layout automation** — Tested **SMTCell 2.0**, a tool that automatically draws standard-cell layouts.
+
+---
+
+## 🚀 Featured Projects
+
+### 🔐 SHA256 Encryption Core — Full Chip Layout on 7nm
+**Tools:** Cadence Genus · Cadence Innovus · Synopsys PrimeTime
+
+**What I did:**
+- Took a SHA256 (security/encryption) design from **code to final layout** on a modified ASAP7 **7nm** technology.
+- Completed every step: **floorplan → power grid → placement → clock tree → routing**.
+- Designed a **multi-layer power network** so every part of the chip gets stable power.
+- **Fixed layout rule errors** after routing and ran **final timing checks** in PrimeTime to make sure the chip meets its speed targets.
+
+| Final routed layout | Cell density map |
+|:---:|:---:|
+| ![SHA256 routed layout in Cadence Innovus](assets/images/sha256-innovus-postroute.jpeg) | ![SHA256 density map in Cadence Innovus](assets/images/sha256-innovus-density-map.jpeg) |
+| The finished chip with all wiring done | Shows how evenly the cells are packed |
+
+---
+
+### 🧱 CFET Design Kit — Ph.D. Research (2026 – Present)
+**Tools:** OpenROAD · Cadence Virtuoso · Cadence Liberate · Sentaurus TCAD · BSIM-CMG
+
+**The problem:** Future chips will stack transistors vertically, but there is **no open design flow** yet that can do true 3D placement and routing for them. Recent research (ISPD 2026) names this as an open gap.
+
+**What I’m building:**
+- An **open-source design flow** (code to layout) for stacked 3D CFET chips.
+- A **design kit (PDK)** backed by device simulations — including standard cells, layer rules and connections between stacked layers.
+- **Device simulations** of stacked transistors to check their electrical and heat behaviour.
+- **Transistor models** for 7nm-class nanosheet devices, used to describe how each cell behaves.
+
+---
+
+### ⚙️ Other Design Flows
+**Tools:** OpenROAD · Synopsys Fusion Compiler · ICC2
+
+- Ran a **32-bit fast multiplier** through the open-source OpenROAD flow.
+- Synthesized an **AES encryption core** and a **RISC-V processor system** in Synopsys Fusion Compiler, including library and wire-model setup.
+- Studied Synopsys ICC2 reference flows for advanced-node design.
+
+![Routing in Synopsys Fusion Compiler](assets/images/fusion-compiler-routing.jpeg)
+*Routing a design in Synopsys Fusion Compiler.*
+
+---
+
+## 🧰 Skills
+
+**🏗️ Physical Design**
+`Cadence Innovus` `Cadence Genus` `Synopsys PrimeTime` `Synopsys Fusion Compiler` `ICC2` `OpenROAD`
+
+**📐 Design Kit & Standard Cells**
+`Cadence Virtuoso` `Cadence Liberate` `Synopsys lc_shell` `ASAP7` `DRC / LVS` `CDL Netlists`
+
+**🔬 Device Simulation**
+`Sentaurus TCAD` `BSIM-CMG` `COMSOL`
+
+**💻 Coding & Verification**
+`Python` `SystemVerilog` `UVM`
+
+**🌐 Focus Areas**
+`3D IC Design` `Advanced Packaging` `Design-Technology Co-Optimization` `Design Automation`
+
+---
+
+## 🎓 Education
+
+| Degree | Institute | Year | Score |
+|---|---|---|---|
+| **Ph.D.**, VLSI Physical Design | IIT Bhubaneswar | 2026 – Present | — |
+| **M.Tech**, VLSI Design & Embedded Systems | NIT Raipur | 2023 – 2025 | **CGPA 9.3** |
+| **B.Tech**, Electrical & Electronics Engg. | BPUT, Odisha | 2018 – 2022 | **CGPA 9.04** |
+
+*M.Tech work:* Simulated and modelled gallium-based biosensor devices, and used machine learning to improve how well they detect biomolecules.
+
+---
+
+## 📄 Publications
+
+1. **Scientific Reports, 2026** — *High-performance AlN/β-Ga₂O₃ MOSHEMT biosensor: Next-generation biomolecular sensing.*
+   S. Samal, **L. Barik**, R. Kumar, *et al.* [DOI →](https://doi.org/10.1038/s41598-026-66206-9)
+2. **IEEE DevIC, 2025** — *GaN Heterostructure-Based MOSHEMT with an Embedded Cavity for Neutral Biomolecule Detection*, pp. 380–384.
+   S. Samal, **L. Barik**, A. Kumar, G. P. Mishra
+
+---
+
+## 🏆 Achievements
+
+- 🥇 **GATE 2023 (EE)** — Qualified, All India Rank **3193**
+- 🥇 **GATE 2024 (EE)** — Qualified, All India Rank **6005**
+- 🏭 **INUP-i2i Workshop, IIT Delhi** (Dec 2024) — Hands-on exposure to chip fabrication and testing facilities
+
+---
+
+<div align="center">
+
+## 📬 Let’s Work Together
+
+Looking for someone who understands chips **from the transistor to the final layout**?
+I’d love to hear from you.
+
+**[📧 bariklaxmidhar81446@gmail.com](mailto:bariklaxmidhar81446@gmail.com)** · **[🔗 LinkedIn](https://linkedin.com/in/Laxmidhar-Barik)** · **[💻 GitHub](https://github.com/Blaxmidhar)**
+
+</div>
