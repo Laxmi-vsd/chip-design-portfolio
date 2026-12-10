@@ -1,0 +1,424 @@
+/* ═══════════════════════════════════════════════════════════════════
+   Laxmidhar Barik — Portfolio Theme (MkDocs Material)
+   Same class names as before, so your existing pages keep working.
+   ═══════════════════════════════════════════════════════════════════ */
+
+/* ─── Design tokens ─────────────────────────────────────────────────── */
+:root {
+  --lb-radius: 12px;
+  --lb-radius-sm: 8px;
+  --lb-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --lb-shadow-hover: 0 10px 28px rgba(0, 0, 0, 0.14);
+  --lb-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --lb-accent: var(--md-primary-fg-color);
+  --lb-accent-soft: color-mix(in srgb, var(--md-primary-fg-color) 12%, transparent);
+  --lb-card-bg: var(--md-default-bg-color);
+  --lb-border: var(--md-default-fg-color--lightest);
+}
+
+[data-md-color-scheme="slate"] {
+  --lb-shadow: 0 2px 10px rgba(0, 0, 0, 0.35);
+  --lb-shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.55);
+  --lb-card-bg: var(--md-code-bg-color);
+  --lb-accent-soft: color-mix(in srgb, var(--md-primary-fg-color) 22%, transparent);
+}
+
+/* ─── Profile Hero ─────────────────────────────────────────────────── */
+.profile-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding: 2rem 2.2rem;
+  margin: 0.5rem 0 2rem;
+  flex-wrap: wrap;
+  border-radius: var(--lb-radius);
+  background:
+    radial-gradient(circle at 0% 0%, var(--lb-accent-soft), transparent 55%),
+    radial-gradient(circle at 100% 100%, var(--lb-accent-soft), transparent 50%),
+    var(--lb-card-bg);
+  border: 1px solid var(--lb-border);
+  box-shadow: var(--lb-shadow);
+  overflow: hidden;
+  animation: lb-fade-up 0.6s var(--lb-ease) both;
+}
+
+/* thin accent bar on top of hero */
+.profile-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--lb-accent), var(--md-accent-fg-color));
+}
+
+.profile-photo-placeholder {
+  position: relative;
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  padding: 4px;
+  background: conic-gradient(from 0deg, var(--lb-accent), var(--md-accent-fg-color), var(--lb-accent));
+  box-shadow: var(--lb-shadow-hover);
+  transition: transform 0.4s var(--lb-ease);
+}
+
+.profile-photo-placeholder:hover {
+  transform: scale(1.04) rotate(-2deg);
+}
+
+.profile-photo-placeholder img,
+.profile-initials {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  border: 4px solid var(--md-default-bg-color);
+}
+
+.profile-photo-placeholder img {
+  object-fit: cover;
+  display: block;
+}
+
+.profile-initials {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.8rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  color: #fff;
+  background: linear-gradient(135deg, var(--lb-accent), var(--md-primary-fg-color--dark));
+}
+
+.profile-intro {
+  flex: 1;
+  min-width: 260px;
+}
+
+.md-typeset .profile-intro h1 {
+  margin: 0 0 0.3rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .profile-intro h3 {
+  margin: 0 0 0.8rem;
+  font-weight: 500;
+  color: var(--md-default-fg-color--light);
+}
+
+/* "Open to opportunities" pill — use <span class="status-pill">…</span> */
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.3rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #1b7f3b;
+  background: rgba(46, 160, 67, 0.12);
+  border: 1px solid rgba(46, 160, 67, 0.35);
+}
+
+.status-pill::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2ea043;
+  animation: lb-pulse 1.8s infinite;
+}
+
+[data-md-color-scheme="slate"] .status-pill {
+  color: #56d364;
+}
+
+/* badges row (shields.io images) */
+.md-typeset .profile-intro img[src*="shields.io"] {
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  border-radius: 4px;
+  transition: transform 0.2s var(--lb-ease);
+}
+
+.md-typeset .profile-intro a:hover img[src*="shields.io"] {
+  transform: translateY(-2px);
+}
+
+/* ─── Shared card style ─────────────────────────────────────────────── */
+.expertise-card,
+.tool-card,
+.contact-card {
+  position: relative;
+  background: var(--lb-card-bg);
+  border: 1px solid var(--lb-border);
+  border-radius: var(--lb-radius);
+  padding: 1.2rem 1.4rem;
+  box-shadow: var(--lb-shadow);
+  transition:
+    transform 0.3s var(--lb-ease),
+    box-shadow 0.3s var(--lb-ease),
+    border-color 0.3s var(--lb-ease);
+  animation: lb-fade-up 0.6s var(--lb-ease) both;
+}
+
+.expertise-card:hover,
+.tool-card:hover,
+.contact-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--lb-shadow-hover);
+  border-color: var(--lb-accent);
+}
+
+.md-typeset .expertise-card h3,
+.md-typeset .tool-card h3,
+.md-typeset .contact-card h3 {
+  font-size: 0.95rem;
+  font-weight: 700;
+  margin: 0 0 0.6rem;
+  color: var(--lb-accent);
+}
+
+.md-typeset .expertise-card p:last-child,
+.md-typeset .tool-card p:last-child,
+.md-typeset .contact-card p:last-child,
+.md-typeset .expertise-card ul:last-child,
+.md-typeset .tool-card ul:last-child {
+  margin-bottom: 0;
+}
+
+/* staggered entrance for cards */
+.expertise-grid > :nth-child(2), .tools-grid > :nth-child(2), .contact-grid > :nth-child(2) { animation-delay: 0.06s; }
+.expertise-grid > :nth-child(3), .tools-grid > :nth-child(3), .contact-grid > :nth-child(3) { animation-delay: 0.12s; }
+.expertise-grid > :nth-child(4), .tools-grid > :nth-child(4), .contact-grid > :nth-child(4) { animation-delay: 0.18s; }
+.expertise-grid > :nth-child(5), .tools-grid > :nth-child(5), .contact-grid > :nth-child(5) { animation-delay: 0.24s; }
+.expertise-grid > :nth-child(6), .tools-grid > :nth-child(6), .contact-grid > :nth-child(6) { animation-delay: 0.30s; }
+
+/* ─── Expertise Grid ────────────────────────────────────────────────── */
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+/* gradient accent strip on the left */
+.expertise-card {
+  overflow: hidden;
+  padding-left: 1.6rem;
+}
+
+.expertise-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 5px;
+  background: linear-gradient(180deg, var(--lb-accent), var(--md-accent-fg-color));
+}
+
+/* ─── Tools Grid ────────────────────────────────────────────────────── */
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+/* tool names written as `code` become clean chips */
+.md-typeset .tool-card code,
+.md-typeset .skill-tags code {
+  display: inline-block;
+  margin: 0.18rem 0.2rem 0.18rem 0;
+  padding: 0.22rem 0.65rem;
+  border-radius: 999px;
+  font-family: var(--md-text-font-family);
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: var(--lb-accent);
+  background: var(--lb-accent-soft);
+  border: 1px solid color-mix(in srgb, var(--lb-accent) 30%, transparent);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.md-typeset .tool-card code:hover,
+.md-typeset .skill-tags code:hover {
+  color: #fff;
+  background: var(--lb-accent);
+}
+
+/* ─── Contact Grid ──────────────────────────────────────────────────── */
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin: 1.2rem 0 2rem;
+}
+
+.contact-card {
+  text-align: center;
+}
+
+.md-typeset .contact-card a {
+  font-weight: 600;
+  word-break: break-word;
+}
+
+/* ─── Section headings ──────────────────────────────────────────────── */
+.md-typeset h2 {
+  position: relative;
+  font-weight: 700;
+  padding-bottom: 0.4rem;
+  margin-top: 2.4rem;
+}
+
+.md-typeset h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 48px;
+  height: 3px;
+  border-radius: 3px;
+  background: linear-gradient(90deg, var(--lb-accent), var(--md-accent-fg-color));
+  transition: width 0.4s var(--lb-ease);
+}
+
+.md-typeset h2:hover::after {
+  width: 96px;
+}
+
+/* softer horizontal rules */
+.md-typeset hr {
+  border: none;
+  height: 1px;
+  margin: 2.2rem 0;
+  background: linear-gradient(90deg, transparent, var(--lb-border), transparent);
+}
+
+/* ─── Callout / blockquote ("Open to Opportunities") ───────────────── */
+.md-typeset blockquote {
+  border-left: 4px solid var(--lb-accent);
+  background: var(--lb-accent-soft);
+  border-radius: 0 var(--lb-radius-sm) var(--lb-radius-sm) 0;
+  padding: 0.8rem 1.2rem;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset blockquote h3 {
+  margin-top: 0.2rem;
+}
+
+/* ─── Tables ────────────────────────────────────────────────────────── */
+.md-typeset table:not([class]) {
+  border: 1px solid var(--lb-border);
+  border-radius: var(--lb-radius-sm);
+  overflow: hidden;
+  box-shadow: var(--lb-shadow);
+  font-size: 0.78rem;
+}
+
+.md-typeset table:not([class]) th {
+  background: linear-gradient(135deg, var(--lb-accent), var(--md-primary-fg-color--dark));
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.md-typeset table:not([class]) tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+.md-typeset table:not([class]) tbody tr:nth-child(even) {
+  background-color: color-mix(in srgb, var(--md-default-fg-color) 3%, transparent);
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background-color: var(--lb-accent-soft);
+}
+
+/* ─── Project screenshots ───────────────────────────────────────────── */
+.md-typeset img:not([src*="shields.io"]):not(.profile-photo-placeholder img) {
+  border-radius: var(--lb-radius-sm);
+  box-shadow: var(--lb-shadow);
+  transition: transform 0.3s var(--lb-ease), box-shadow 0.3s var(--lb-ease);
+}
+
+.md-typeset img:not([src*="shields.io"]):not(.profile-photo-placeholder img):hover {
+  transform: scale(1.015);
+  box-shadow: var(--lb-shadow-hover);
+}
+
+/* ─── Links & focus (keyboard friendly) ─────────────────────────────── */
+.md-typeset a {
+  transition: color 0.2s ease;
+}
+
+.md-typeset a:focus-visible,
+.expertise-card:focus-within,
+.tool-card:focus-within,
+.contact-card:focus-within {
+  outline: 2px solid var(--lb-accent);
+  outline-offset: 3px;
+}
+
+/* ─── Animations ────────────────────────────────────────────────────── */
+@keyframes lb-fade-up {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes lb-pulse {
+  0%   { box-shadow: 0 0 0 0 rgba(46, 160, 67, 0.6); }
+  70%  { box-shadow: 0 0 0 8px rgba(46, 160, 67, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(46, 160, 67, 0); }
+}
+
+/* respect users who prefer less motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ─── Mobile ────────────────────────────────────────────────────────── */
+@media (max-width: 600px) {
+  .profile-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 1.6rem 1.2rem;
+    gap: 1.2rem;
+  }
+  .profile-photo-placeholder {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto;
+  }
+  .profile-intro {
+    min-width: 0;
+  }
+  .expertise-grid,
+  .tools-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Print (clean resume printout) ─────────────────────────────────── */
+@media print {
+  .profile-hero,
+  .expertise-card,
+  .tool-card,
+  .contact-card {
+    box-shadow: none;
+    animation: none;
+    break-inside: avoid;
+  }
+  .md-typeset h2::after {
+    display: none;
+  }
+}
+}
