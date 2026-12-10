@@ -9,11 +9,11 @@
 **Journal:** *Applied Physics A(Q2)*  
 **Status:** Accepted.
 
-Analysis and optimisation of sensitivity of AlN/β-Ga₂O₃ based MOSHEMT pH Sensor for biosensing applications
 ### 2. Design of Highly Sensitive AlN/β-Ga₂O₃ MOSHEMT as Bio-sensor
-**Authors:**  S. Samal,Laxmidhar Barik, Yogendra Kumar, and A. Kumar  
-**Journal:** Scientific Reports (Q1)
-**Status:** :fontawesome-solid-clock:{ style="color: orange" } Submitted
+**Authors:** S. Samal, Laxmidhar Barik, and A. Kumar  
+**Journal:** *Scientific Reports* (Q1)  
+**DOI:** [10.1038/s41598-026-66206-9](https://doi.org/10.1038/s41598-026-66206-9)  
+**Status:** :fontawesome-solid-circle-check:{ style="color: green" } Published
 ## Conference Papers
 ### 3. GaN Heterostructure MOSHEMT with Embedded Cavity for Biomolecule Detection
 **Authors:** S. Samal, Laxmidhar Barik, A. Kumar, and G. P. Mishra  
